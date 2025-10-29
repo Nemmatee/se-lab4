@@ -1,0 +1,2 @@
+GT4500,0,0,0,0 # try to fire both of the torpedo stores and both of them are empty
+TORPEDO,ALL

@@ -1,0 +1,3 @@
+GT4500,2,0,0,0
+TORPEDO,SINGLE # although primary was fired last time, but the secondary is empty thus try to fire primary again
+TORPEDO,SINGLE

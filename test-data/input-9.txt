@@ -1,0 +1,4 @@
+# try to fire both of the torpedo stores and if one of them is empty
+# two valid configurations: (1,0,0,0) or (0,0,0,1)
+GT4500,1,0,0,0
+TORPEDO,ALL
