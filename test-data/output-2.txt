@@ -1,0 +1,3 @@
+SUCCESS  # ship created
+SUCCESS  # primary fired
+SUCCESS  # secondary fired (alternating)

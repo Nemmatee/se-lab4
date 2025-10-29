@@ -1,0 +1,4 @@
+SUCCESS  # ship created
+SUCCESS  # first: primary
+SUCCESS  # second: secondary
+SUCCESS  # third: secondary again since primary empty

@@ -1,0 +1,2 @@
+SUCCESS  # ship created
+FAIL     # fired store failed, other not tried

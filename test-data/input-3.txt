@@ -1,0 +1,2 @@
+GT4500,0,0,1,0
+TORPEDO,SINGLE # if next in line is empty, tries the other store
